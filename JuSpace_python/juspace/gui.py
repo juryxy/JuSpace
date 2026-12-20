@@ -91,7 +91,7 @@ def selected_paths(widget):
 class MainWindow(W.QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle('JuSpace 2.1 — Python')
+        self.setWindowTitle('JuSpace 2.1 â€” Python')
         self.resize(900, 600)
         self.setMinimumSize(900, 600)
         self.result = None
@@ -104,6 +104,18 @@ class MainWindow(W.QMainWindow):
             QMainWindow, QTabWidget::pane {background: #f5f5fa;}
             QListWidget, QTableWidget, QLineEdit, QComboBox, QSpinBox {background: white;}
             QTabBar::tab {padding: 8px 18px;}
+            QComboBox {color: #202020;}
+            QComboBox QAbstractItemView {
+                background-color: white;
+                color: #202020;
+                selection-background-color: #287db1;
+                selection-color: white;
+            }
+            QComboBox QAbstractItemView::item:hover,
+            QComboBox QAbstractItemView::item:selected {
+                background-color: #287db1;
+                color: white;
+            }
             QListWidget::item:selected:active,
             QListWidget::item:selected:!active {
                 background-color: #287db1;
@@ -155,7 +167,7 @@ class MainWindow(W.QMainWindow):
         self.tabs.currentChanged.connect(self.tab_changed)
         self.tabs.setTabEnabled(2, False)
         self.tab_changed(0)
-        self.statusBar().showMessage('Ready • JuSpace v2.1 numerical compatibility')
+        self.statusBar().showMessage('Ready â€¢ JuSpace v2.1 numerical compatibility')
 
     def build_inputs(self):
         tab = W.QWidget()
@@ -166,6 +178,7 @@ class MainWindow(W.QMainWindow):
         grid.setVerticalSpacing(12)
         grid.addWidget(label('Select Atlas:', True), 0, 0)
         self.atlas_combo = W.QComboBox()
+        self.atlas_combo.setView(W.QListView())
         for atlas in catalogue(DATA_ROOT/'atlas'):
             self.atlas_combo.addItem(atlas.name, str(atlas))
         index = self.atlas_combo.findText('m_labels_Neuromorphometrics.nii')
@@ -174,6 +187,7 @@ class MainWindow(W.QMainWindow):
         grid.addWidget(button('Custom Atlas', self.custom_atlas, '#80b3e6'), 0, 2, 1, 2, alignment=QtCore.Qt.AlignmentFlag.AlignLeft)
         grid.addWidget(label('Study Design:', True), 1, 0)
         self.design = W.QComboBox()
+        self.design.setView(W.QListView())
         self.design.addItems(DESIGNS)
         self.design.setMinimumWidth(255)
         self.design.setSizeAdjustPolicy(W.QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
@@ -605,12 +619,12 @@ class MainWindow(W.QMainWindow):
         dialog.exec()
 
     def about(self):
-        W.QMessageBox.about(self, 'JuSpace 2.1 — Python',
+        W.QMessageBox.about(self, 'JuSpace 2.1 â€” Python',
             'Python port of JuSpace v2.1 by Juergen Dukart and colleagues.\n\n'
-            'Dukart et al. (2021), Human Brain Mapping 42:555–566.\nDOI: 10.1002/hbm.25244\n\n'
+            'Dukart et al. (2021), Human Brain Mapping 42:555â€“566.\nDOI: 10.1002/hbm.25244\n\n'
             'Upstream: https://github.com/juryxy/JuSpace\n'
             'CC BY-NC-SA 4.0; individual templates have their own source terms.\n\n'
-            'Numerical conventions follow v2.1. See Help → Compatibility notes.')
+            'Numerical conventions follow v2.1. See Help â†’ Compatibility notes.')
 
     def error(self, text):
         W.QMessageBox.warning(self, 'JuSpace', text)
