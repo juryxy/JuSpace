@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "juspace-python"
+version = "2.1.0"
+description = "Python desktop port of JuSpace v2.1"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.0,<3", "scipy>=1.14,<2", "nibabel>=5.3,<6", "PySide6>=6.8,<7", "matplotlib>=3.9,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.gui-scripts]
+juspace-gui = "juspace.gui:main"
+
+[project.scripts]
+juspace = "juspace.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["juspace*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

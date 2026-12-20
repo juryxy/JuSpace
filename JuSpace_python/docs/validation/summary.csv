@@ -1,0 +1,49 @@
+case,design,metric,adjust_t1,status,checks,failed_checks,max_coefficient_abs_diff,max_p_exact_abs_diff,p_exact_bitwise_equal,matlab_seconds,python_seconds
+design1_metric1_T10,1) Effect size between groups,Spearman,False,MATCH,14,0,2.7755575615628914e-16,0.0,True,10.0318941,1.6961345672607422
+design1_metric1_T11,1) Effect size between groups,Spearman,True,MATCH,15,0,3.3306690738754696e-16,0.0,True,9.2901913,1.8785607814788818
+design1_metric2_T10,1) Effect size between groups,Pearson,False,MATCH,15,0,3.885780586188048e-16,0.0,True,8.1695496,1.156395673751831
+design1_metric2_T11,1) Effect size between groups,Pearson,True,MATCH,16,0,4.440892098500626e-16,0.0,True,8.3675638,1.235008716583252
+design1_metric3_T10,1) Effect size between groups,Multiple Linear Regression,False,MATCH,18,0,1.0436096431476471e-14,0.0,True,8.0609267,1.3864128589630127
+design1_metric3_T11,1) Effect size between groups,Multiple Linear Regression,True,MATCH,19,0,1.3766765505351941e-14,0.0,True,7.9544386,1.4562368392944336
+design2_metric1_T10,2) Effect size within group,Spearman,False,MATCH,14,0,2.220446049250313e-16,0.0,True,8.7843087,1.7896678447723389
+design2_metric1_T11,2) Effect size within group,Spearman,True,MATCH,15,0,3.3306690738754696e-16,0.0,True,9.4973671,1.9152956008911133
+design2_metric2_T10,2) Effect size within group,Pearson,False,MATCH,15,0,3.3306690738754696e-16,0.0,True,7.3470246,1.1020832061767578
+design2_metric2_T11,2) Effect size within group,Pearson,True,MATCH,16,0,3.3306690738754696e-16,0.0,True,8.7522548,1.1996989250183105
+design2_metric3_T10,2) Effect size within group,Multiple Linear Regression,False,MATCH,18,0,1.6431300764452317e-14,0.0,True,8.4331496,1.3289680480957031
+design2_metric3_T11,2) Effect size within group,Multiple Linear Regression,True,MATCH,19,0,1.021405182655144e-14,0.0,True,8.754663,1.3105409145355225
+design3_metric1_T10,3) Mean from set 1,Spearman,False,MATCH,83,0,2.220446049250313e-16,0.0,True,11.0901554,2.459118604660034
+design3_metric1_T11,3) Mean from set 1,Spearman,True,MATCH,84,0,6.661338147750939e-16,0.0,True,10.4810134,2.606551170349121
+design3_metric2_T10,3) Mean from set 1,Pearson,False,MATCH,84,0,1.3322676295501878e-15,0.0,True,6.1610287,1.9619123935699463
+design3_metric2_T11,3) Mean from set 1,Pearson,True,MATCH,85,0,1.1102230246251565e-15,0.0,True,6.8376247,1.9109630584716797
+design3_metric3_T10,3) Mean from set 1,Multiple Linear Regression,False,DIFFERENCE,88,73,1.2101430968414206e-14,0.04895104895104896,False,8.1676693,2.734501600265503
+design3_metric3_T11,3) Mean from set 1,Multiple Linear Regression,True,DIFFERENCE,89,73,9.325873406851315e-15,0.049950049950049924,False,8.2802932,2.5845842361450195
+design4_metric1_T10,4) Set 1 each image,Spearman,False,MATCH,82,0,1.1102230246251565e-15,0.0,True,13.425007,3.5987157821655273
+design4_metric1_T11,4) Set 1 each image,Spearman,True,MATCH,83,0,1.4432899320127035e-15,0.0,True,17.4187233,3.355801582336426
+design4_metric2_T10,4) Set 1 each image,Pearson,False,MATCH,83,0,3.552713678800501e-15,0.0,True,8.6837684,2.911987543106079
+design4_metric2_T11,4) Set 1 each image,Pearson,True,MATCH,84,0,3.6637359812630166e-15,0.0,True,9.7239523,2.9896106719970703
+design4_metric3_T10,4) Set 1 each image,Multiple Linear Regression,False,DIFFERENCE,171,73,2.353672812205332e-14,0.05994005994005991,False,8.2610585,3.002173662185669
+design4_metric3_T11,4) Set 1 each image,Multiple Linear Regression,True,DIFFERENCE,172,73,2.4744095661333176e-14,0.06593406593406592,False,8.4231349,3.053528308868408
+design5_metric1_T10,5) Individual z-scores for set 1 relative to set 2,Spearman,False,MATCH,14,0,5.551115123125783e-17,0.0,True,13.9682376,1.8869154453277588
+design5_metric1_T11,5) Individual z-scores for set 1 relative to set 2,Spearman,True,MATCH,15,0,1.1102230246251565e-16,0.0,True,15.8368421,2.0500638484954834
+design5_metric2_T10,5) Individual z-scores for set 1 relative to set 2,Pearson,False,MATCH,15,0,1.249000902703301e-16,0.0,True,10.5623623,1.1270112991333008
+design5_metric2_T11,5) Individual z-scores for set 1 relative to set 2,Pearson,True,MATCH,16,0,1.3877787807814457e-16,0.0,True,12.4209121,1.2214667797088623
+design5_metric3_T10,5) Individual z-scores for set 1 relative to set 2,Multiple Linear Regression,False,MATCH,102,0,3.4139358007223564e-15,0.0,True,9.0754644,0.9293253421783447
+design5_metric3_T11,5) Individual z-scores for set 1 relative to set 2,Multiple Linear Regression,True,MATCH,103,0,5.2735593669694936e-15,0.0,True,9.0322536,0.9893670082092285
+design6_metric1_T10,6) pair-wise difference set 1 relative to set 2,Spearman,False,MATCH,14,0,9.71445146547012e-17,0.0,True,14.7260267,1.7704646587371826
+design6_metric1_T11,6) pair-wise difference set 1 relative to set 2,Spearman,True,MATCH,15,0,9.71445146547012e-17,0.0,True,15.2382384,1.8788459300994873
+design6_metric2_T10,6) pair-wise difference set 1 relative to set 2,Pearson,False,MATCH,15,0,7.28583859910259e-17,0.0,True,9.9745942,0.8767831325531006
+design6_metric2_T11,6) pair-wise difference set 1 relative to set 2,Pearson,True,MATCH,16,0,8.326672684688674e-17,0.0,True,10.6757203,0.9078106880187988
+design6_metric3_T10,6) pair-wise difference set 1 relative to set 2,Multiple Linear Regression,False,MATCH,102,0,2.4077961846558082e-15,0.0,True,7.5094581,0.8629457950592041
+design6_metric3_T11,6) pair-wise difference set 1 relative to set 2,Multiple Linear Regression,True,MATCH,103,0,3.668940151690947e-15,0.0,True,7.697854,0.764955997467041
+design7_metric1_T10,7) Leave-one-out from set 1,Spearman,False,MATCH,83,0,6.418476861114186e-17,0.0,True,13.0561024,2.7318403720855713
+design7_metric1_T11,7) Leave-one-out from set 1,Spearman,True,MATCH,84,0,5.724587470723463e-17,0.0,True,14.2498743,3.327903985977173
+design7_metric2_T10,7) Leave-one-out from set 1,Pearson,False,MATCH,84,0,7.28583859910259e-17,0.0,True,7.3112068,2.823145866394043
+design7_metric2_T11,7) Leave-one-out from set 1,Pearson,True,MATCH,85,0,8.673617379884035e-17,0.0,True,8.7694942,2.6005897521972656
+design7_metric3_T10,7) Leave-one-out from set 1,Multiple Linear Regression,False,DIFFERENCE,172,73,1.1934897514720433e-15,0.038961038961038974,False,7.6729984,2.7833316326141357
+design7_metric3_T11,7) Leave-one-out from set 1,Multiple Linear Regression,True,DIFFERENCE,173,73,1.0685896612017132e-15,0.03596403596403602,False,8.0188786,2.861818552017212
+design8_metric1_T10,8) Set 1 each compares against null distribution,Spearman,False,MATCH,83,0,3.3306690738754696e-16,0.0,True,13.5079318,2.5882933139801025
+design8_metric1_T11,8) Set 1 each compares against null distribution,Spearman,True,MATCH,84,0,4.440892098500626e-16,0.0,True,16.4139695,2.392822742462158
+design8_metric2_T10,8) Set 1 each compares against null distribution,Pearson,False,MATCH,84,0,3.885780586188048e-16,0.0,True,8.5577026,1.8354017734527588
+design8_metric2_T11,8) Set 1 each compares against null distribution,Pearson,True,MATCH,85,0,8.881784197001252e-16,0.0,True,9.9817663,1.9188408851623535
+design8_metric3_T10,8) Set 1 each compares against null distribution,Multiple Linear Regression,False,DIFFERENCE,172,73,7.771561172376096e-15,0.05794205794205798,False,8.4333272,1.4083895683288574
+design8_metric3_T11,8) Set 1 each compares against null distribution,Multiple Linear Regression,True,DIFFERENCE,173,73,6.439293542825908e-15,0.04395604395604391,False,8.478191,1.7234108448028564
