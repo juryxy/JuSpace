@@ -1,4 +1,7 @@
-"""Example: a single function call runs the same pipeline as the GUI."""
+"""Example: a single function call runs the same pipeline as the GUI.
+
+See selected_maps_and_groups.py for selected templates, multiple atlases,
+paired groups, CSV manifests, and file-order inspection."""
 from juspace.api import analyze
 
 
