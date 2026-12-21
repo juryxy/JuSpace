@@ -91,7 +91,7 @@ def selected_paths(widget):
 class MainWindow(W.QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle('JuSpace 2.1 â€” Python')
+        self.setWindowTitle('JuSpace 2.1 — Python')
         self.resize(900, 600)
         self.setMinimumSize(900, 600)
         self.result = None
@@ -167,7 +167,7 @@ class MainWindow(W.QMainWindow):
         self.tabs.currentChanged.connect(self.tab_changed)
         self.tabs.setTabEnabled(2, False)
         self.tab_changed(0)
-        self.statusBar().showMessage('Ready â€¢ JuSpace v2.1 numerical compatibility')
+        self.statusBar().showMessage('Ready • JuSpace v2.1 numerical compatibility')
 
     def build_inputs(self):
         tab = W.QWidget()
@@ -619,12 +619,12 @@ class MainWindow(W.QMainWindow):
         dialog.exec()
 
     def about(self):
-        W.QMessageBox.about(self, 'JuSpace 2.1 â€” Python',
+        W.QMessageBox.about(self, 'JuSpace 2.1 — Python',
             'Python port of JuSpace v2.1 by Juergen Dukart and colleagues.\n\n'
-            'Dukart et al. (2021), Human Brain Mapping 42:555â€“566.\nDOI: 10.1002/hbm.25244\n\n'
+            'Dukart et al. (2021), Human Brain Mapping 42:555–566.\nDOI: 10.1002/hbm.25244\n\n'
             'Upstream: https://github.com/juryxy/JuSpace\n'
             'CC BY-NC-SA 4.0; individual templates have their own source terms.\n\n'
-            'Numerical conventions follow v2.1. See Help â†’ Compatibility notes.')
+            'Numerical conventions follow v2.1. See Help → Compatibility notes.')
 
     def error(self, text):
         W.QMessageBox.warning(self, 'JuSpace', text)
@@ -646,6 +646,13 @@ def main():
     app.setOrganizationName('JuSpace')
     app.setStyle('Fusion')
     app.setFont(QtGui.QFont('Segoe UI', 9))
+    if not any((DATA_ROOT/'atlas').glob('*.nii*')):
+        W.QMessageBox.critical(None, 'JuSpace assets missing',
+            'The atlas/template bundle has not been installed.\n\n'
+            'Run the setup script in the JuSpace Python folder, or run\n'
+            'python scripts/download_assets.py using its virtual environment.\n\n'
+            f'Expected data folder: {DATA_ROOT}')
+        sys.exit(1)
     window = MainWindow()
     window.show()
     sys.exit(app.exec())

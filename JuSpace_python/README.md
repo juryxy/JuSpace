@@ -68,6 +68,22 @@ Run the standalone unit tests after `python scripts/setup.py --test`: `python -m
 
 ## Assets and storage
 
+**The GitHub source folder does not contain the binary maps. Run setup before launching.** Setup downloads all 3 atlases, 44 PET maps, 27 cellular/mRNA maps, T1/masks, and 71 spatial-null matrices. Null matrices are converted to `.npz` automatically. The original source assets remain in the repository's `JuSpace_v2` folder; Python installs its own verified copies into `JuSpace_python/data`.
+
+If setup was skipped or interrupted, rerun it, or repair/download the assets from this folder:
+
+```powershell
+# Windows, after the virtual environment has been installed
+.\.venv\Scripts\python.exe scripts\download_assets.py
+```
+
+```sh
+# macOS/Linux, after the virtual environment has been installed
+./.venv/bin/python scripts/download_assets.py
+```
+
+The downloader reuses verified files, so it can safely be rerun after an interrupted download. Internet access is required for missing files. If no atlas is installed, the GUI displays setup instructions instead of opening with an empty atlas list.
+
 The downloader is pinned to JuSpace commit `99c08a889b292d1f28a89aa12df25663243f16c8`. `assets-manifest.json` records upstream URLs and checksums for 44 PET maps, 27 cellular/mitochondrial maps, three atlases, T1, citations, and spatial-null caches.
 
 Installed assets live in `data/`; bundled nulls in `data/nullMaps/<atlas>/*.npz`; generated/extended nulls in `.null-cache/`. Set `JUSPACE_DATA_DIR` before starting Python to use another compatible asset bundle containing NPZ null matrices. Results, assets, caches, virtual environments, and logs are ignored by Git.
